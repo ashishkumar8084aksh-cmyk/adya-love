@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Open at your own risk</title>
+  <style>
+    body {
+      background: #0f0f0f;
+      color: white;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    .box {
+      background: linear-gradient(135deg, #ff4d6d, #c9184a);
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 400px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h1>⚠️ Open at your own risk</h1>
+  <p>This page may cause smiles, blushes, and missing someone.</p>
+  <button onclick="showLove()">I dare ❤️</button>
+  <p id="love" style="display:none; margin-top:20px;">
+    Hey Adya 💖<br>
+    If you’re reading this…<br>
+    you already own my heart 😌
+  </p>
+</div>
+
+<script>
+function showLove() {
+  document.getElementById("love").style.display = "block";
+}
+</script>
+
+</body>
+</html>
